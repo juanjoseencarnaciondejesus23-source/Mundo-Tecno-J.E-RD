@@ -1907,9 +1907,18 @@ function mtjeStreetLayer() {
             #cart-sidebar { max-width: 100vw !important; width: 100vw !important; }
         }
 
-        /* Navbar: logo + controles no se solapan */
+        /* Navbar: logo + controles no se solapan ni se cortan en móvil/tablet */
         @media (max-width: 768px) {
-            nav .flex { flex-wrap: nowrap; gap: 6px; }
+            nav .flex { flex-wrap: nowrap; gap: 4px; min-width: 0; }
+            nav .max-w-7xl { padding-left: 8px; padding-right: 8px; }
+            #logo-secret-trigger { max-width: 55%; }
+        }
+        @media (max-width: 480px) {
+            nav button[onclick="toggleCartMenu()"] {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+            #mobile-nav-toggle { padding: 6px !important; }
         }
 
         /* Sección nosotros */
@@ -2852,21 +2861,81 @@ function mtjeStreetLayer() {
         border-bottom: 1px solid var(--border-glow) !important;
         box-shadow: 0 1px 40px rgba(0,0,0,0.6), 0 0 0 1px rgba(201,168,76,0.05) !important;
     }
-    /* Logo brand name upgrade */
+    /* Logo brand name — BULLETPROOF responsive (never cut off on any phone/tablet) */
+    #logo-secret-trigger {
+        min-width: 0 !important;
+        max-width: 58vw !important;
+        overflow: hidden !important;
+        flex-shrink: 1 !important;
+    }
+    #logo-secret-trigger .leading-tight {
+        min-width: 0 !important;
+        overflow: hidden !important;
+        max-width: 100% !important;
+    }
     #logo-secret-trigger .leading-tight span {
-        background: linear-gradient(135deg, #fff 30%, var(--gold-light) 70%, var(--gold) 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        font-family: 'Bebas Neue', sans-serif !important;
-        font-size: 22px !important;
-        letter-spacing: 0.05em;
+        background: linear-gradient(135deg, #fff 30%, var(--gold-light) 70%, var(--gold) 100%) !important;
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        background-clip: text !important;
+        font-family: 'Bebas Neue', 'Syne', system-ui, sans-serif !important;
+        font-size: 15px !important;          /* safe default for most phones */
+        letter-spacing: 0.02em !important;
+        white-space: nowrap !important;
+        display: block !important;
+        line-height: 1.1 !important;
+        max-width: 100% !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
     }
     #logo-secret-trigger .leading-tight span span {
-        background: linear-gradient(135deg, var(--gold), var(--gold-light));
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
+        background: linear-gradient(135deg, var(--gold), var(--gold-light)) !important;
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        background-clip: text !important;
+    }
+    /* Tablets and larger phones */
+    @media (min-width: 400px) {
+        #logo-secret-trigger .leading-tight span {
+            font-size: 17px !important;
+        }
+    }
+    @media (min-width: 640px) {
+        #logo-secret-trigger {
+            max-width: 260px !important;
+        }
+        #logo-secret-trigger .leading-tight span {
+            font-size: 20px !important;
+            letter-spacing: 0.04em !important;
+        }
+    }
+    @media (min-width: 1024px) {
+        #logo-secret-trigger .leading-tight span {
+            font-size: 22px !important;
+        }
+    }
+    /* Very small phones */
+    @media (max-width: 360px) {
+        #logo-secret-trigger {
+            max-width: 48vw !important;
+        }
+        #logo-secret-trigger .leading-tight span {
+            font-size: 12px !important;
+            letter-spacing: 0 !important;
+        }
+        #logo-secret-trigger svg {
+            width: 24px !important;
+            height: 24px !important;
+            flex-shrink: 0 !important;
+        }
+    }
+    /* Force nav itself never to overflow */
+    nav {
+        overflow: hidden !important;
+    }
+    nav > div {
+        min-width: 0 !important;
+        overflow: hidden !important;
     }
     /* ══ NAV LINKS — FORZADO MÁXIMA VISIBILIDAD ══ */
     #main-nav-links a.nav-link,
@@ -2945,13 +3014,18 @@ function mtjeStreetLayer() {
         font-family: 'JetBrains Mono', monospace !important;
         letter-spacing: 0.12em !important;
     }
-    /* Hero headline — massive typographic impact */
+    /* Hero headline — massive but safe on mobile (no overflow) */
     #inicio h2 {
         font-family: 'Bebas Neue', sans-serif !important;
-        font-size: clamp(3.5rem, 9vw, 8rem) !important;
+        font-size: clamp(1.75rem, 7.5vw, 8rem) !important;
         font-weight: 400 !important;
         letter-spacing: 0.02em !important;
-        line-height: 0.95 !important;
+        line-height: 1.05 !important;
+        max-width: 100% !important;
+        overflow-wrap: break-word !important;
+        word-break: break-word !important;
+        padding-left: 4px;
+        padding-right: 4px;
     }
     #inicio h2 span {
         background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 35%, var(--neon-cyan) 70%, var(--gold-light) 100%) !important;
@@ -4008,9 +4082,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- NAV -->
     <nav aria-label="Navegación principal" class="bg-white/90 dark:bg-slate-800/90 backdrop-blur-md shadow-lg fixed w-full z-40 transition-colors border-b border-slate-100 dark:border-slate-700">
-        <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 sm:py-4 flex justify-between items-center gap-2">
-            <div class="flex items-center gap-2 flex-shrink-0" id="logo-secret-trigger" style="cursor:default;">
-                <svg width="36" height="36" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-label="Mundo Tecno J.E">
+        <div class="max-w-7xl mx-auto px-2 sm:px-6 py-3 sm:py-4 flex justify-between items-center gap-1 sm:gap-2 min-w-0">
+            <div class="flex items-center gap-1.5 sm:gap-2 min-w-0 flex-shrink" id="logo-secret-trigger" style="cursor:default;">
+                <svg width="36" height="36" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-label="Mundo Tecno J.E" class="flex-shrink-0">
                   <polygon points="45,4 81,24 81,66 45,86 9,66 9,24" fill="#1a2b4a"/>
                   <line x1="45" y1="14" x2="45" y2="32" stroke="#1D9E75" stroke-width="3" stroke-linecap="round"/>
                   <line x1="45" y1="58" x2="45" y2="76" stroke="#1D9E75" stroke-width="3" stroke-linecap="round"/>
@@ -4028,7 +4102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <circle cx="71" cy="52" r="4" fill="#378ADD"/>
                 </svg>
                 <div class="leading-tight">
-                  <span class="text-base sm:text-xl font-bold tracking-tight" style="font-family:'Syne',sans-serif;">Mundo Tecno <span class="text-blue-600 dark:text-blue-400">J.E</span></span>
+                  <span class="font-bold">Mundo Tecno <span>J.E</span></span>
                 </div>
             </div>
             <!-- Desktop nav links -->
@@ -11156,9 +11230,12 @@ document.addEventListener('contextmenu', e => { if(e.target.tagName==='IMG') e.p
 })();
 </script>
 
-\n<div id="mtje-cookie-banner" class="mtje-cookie-banner" role="dialog" aria-labelledby="mtje-cookie-title" hidden><strong id="mtje-cookie-title">Privacidad y cookies</strong><p style="margin:7px 0 0;font-size:12px;line-height:1.55;color:#cbd5e1">Usamos almacenamiento necesario para que el sitio funcione y, solo si lo autorizas, seguimiento analítico para medir visitas y mejorar el servicio. <a href="#politica-cookies" onclick="mtjeOpenLegal('cookies');return false;" style="color:#93c5fd;text-decoration:underline">Ver Política de Cookies</a>.</p><div class="mtje-cookie-actions"><button type="button" class="mtje-cookie-primary" onclick="mtjeSetAnalyticsConsent(true)">Aceptar analítica</button><button type="button" class="mtje-cookie-secondary" onclick="mtjeSetAnalyticsConsent(false)">Rechazar analítica</button><button type="button" class="mtje-cookie-secondary" onclick="mtjeOpenLegal('cookies')">Ver detalles</button></div></div>\n<div id="mtje-legal-modal" class="mtje-legal-modal" role="dialog" aria-modal="true" aria-labelledby="mtje-legal-title" onclick="if(event.target===this)mtjeCloseLegal()"><article class="mtje-legal-card"><div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start"><div><h2 id="mtje-legal-title" style="margin:0 0 6px;font-size:24px"></h2><p id="mtje-legal-updated" style="margin:0;color:#64748b;font-size:12px"></p></div><button type="button" aria-label="Cerrar documento legal" onclick="mtjeCloseLegal()" style="border:0;background:transparent;font-size:26px;cursor:pointer">×</button></div><div id="mtje-legal-body" style="margin-top:20px;line-height:1.65;font-size:14px"></div></article></div>\n<script>
+<div id="mtje-cookie-banner" class="mtje-cookie-banner" role="dialog" aria-labelledby="mtje-cookie-title" hidden><strong id="mtje-cookie-title">Privacidad y cookies</strong><p style="margin:7px 0 0;font-size:12px;line-height:1.55;color:#cbd5e1">Usamos almacenamiento necesario para que el sitio funcione y, solo si lo autorizas, seguimiento analítico para medir visitas y mejorar el servicio. <a href="#politica-cookies" onclick="mtjeOpenLegal('cookies');return false;" style="color:#93c5fd;text-decoration:underline">Ver Política de Cookies</a>.</p><div class="mtje-cookie-actions"><button type="button" class="mtje-cookie-primary" onclick="mtjeSetAnalyticsConsent(true)">Aceptar analítica</button><button type="button" class="mtje-cookie-secondary" onclick="mtjeSetAnalyticsConsent(false)">Rechazar analítica</button><button type="button" class="mtje-cookie-secondary" onclick="mtjeOpenLegal('cookies')">Ver detalles</button></div></div>
+<div id="mtje-legal-modal" class="mtje-legal-modal" role="dialog" aria-modal="true" aria-labelledby="mtje-legal-title" onclick="if(event.target===this)mtjeCloseLegal()"><article class="mtje-legal-card"><div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start"><div><h2 id="mtje-legal-title" style="margin:0 0 6px;font-size:24px"></h2><p id="mtje-legal-updated" style="margin:0;color:#64748b;font-size:12px"></p></div><button type="button" aria-label="Cerrar documento legal" onclick="mtjeCloseLegal()" style="border:0;background:transparent;font-size:26px;cursor:pointer">×</button></div><div id="mtje-legal-body" style="margin-top:20px;line-height:1.65;font-size:14px"></div></article></div>
+<script>
 (function(){
 const L={privacy:{t:'Política de Privacidad',b:`<h3>1. Responsable</h3><p><strong>Mundo Tecno J.E</strong>. Dirección publicada: <strong>Cruce de Manoguayabo #137, Plaza A &amp; R, Santo Domingo Oeste, República Dominicana</strong>. Teléfono: <strong>809-993-7908</strong>. Correo: <strong>mundotecnoje@gmail.com</strong>.</p><p>No se ha inventado un RNC: no aparece identificado en la información actualmente disponible del sitio.</p><h3>2. Datos</h3><p>Según la función utilizada podemos recibir nombre, teléfono, correo, dirección de entrega, datos de facturación que el cliente decida suministrar, información de pedidos/citas/soporte y datos técnicos. El tracker de visitas también puede tratar IP y datos técnicos, pero se mantiene desactivado hasta que el visitante acepte la analítica.</p><h3>3. Finalidades</h3><p>Gestionar pedidos, citas, soporte, delivery, facturación, comunicaciones solicitadas, seguridad y prevención de abuso. La analítica se utiliza únicamente si se autoriza.</p><h3>4. Consentimiento y derechos</h3><p>Cuando el tratamiento requiera consentimiento, se solicita de forma separada. La Ley 172-13 exige información previa clara sobre finalidad, responsable/destinatarios y derechos, y contempla consentimiento libre, expreso y consciente en los tratamientos sujetos a consentimiento. </p><h3>5. Proveedores</h3><p>El sitio utiliza Firebase/Google para autenticación, base de datos y almacenamiento, además de mapas y librerías externas. Esos proveedores pueden procesar datos técnicos necesarios para prestar sus servicios.</p><h3>6. Conservación y seguridad</h3><p>Los datos se conservarán el tiempo necesario para la relación comercial, obligaciones legales, reclamaciones y seguridad. Ningún sistema conectado a Internet ofrece riesgo cero.</p><h3>7. Solicitudes</h3><p>Para solicitar acceso, rectificación, supresión o retirada de un consentimiento cuando proceda: <strong>mundotecnoje@gmail.com</strong>. Puede pedirse verificación razonable de identidad.</p>`},terms:{t:'Términos y Condiciones',b:`<h3>1. Objeto</h3><p>Regulan el uso del sitio y las solicitudes de productos, servicios técnicos, citas y delivery de Mundo Tecno J.E.</p><h3>2. Información comercial</h3><p>Precios, disponibilidad, características, tiempos y condiciones deben verificarse antes de confirmar una compra. No deben presentarse como disponibles productos o servicios que no puedan suministrarse en las condiciones anunciadas.</p><h3>3. Pedidos</h3><p>Enviar un pedido constituye una solicitud. La aceptación definitiva puede depender de disponibilidad, datos del cliente, pago y entrega. Se emitirá el comprobante o factura que corresponda.</p><h3>4. Contra reembolso</h3><p>Cuando esta modalidad esté disponible, el cliente paga al recibir. Antes del despacho se confirmarán monto, dirección, teléfono, cobertura y costos de entrega. Si no está disponible para una dirección o pedido, se informará antes de despachar.</p><h3>5. Delivery</h3><p>El cliente debe proporcionar dirección y teléfono correctos. Las coordenadas se usan para facilitar la entrega cuando el cliente activa esa función.</p><h3>6. Garantías y reclamaciones</h3><p>Las garantías dependen del producto/servicio y de la normativa aplicable. El consumidor conserva los derechos reconocidos por la Ley 358-05; Pro Consumidor destaca el derecho a información clara, verificable y en español, comprobantes y garantía. </p><h3>7. Publicidad</h3><p>No se usarán reseñas ficticias ni afirmaciones de experiencia, resultados o volumen que no puedan respaldarse. La información comercial debe ser veraz, clara, suficiente y verificable. </p><h3>8. Propiedad intelectual</h3><p>Los logotipos, textos, código y fotografías propias pertenecen a sus titulares. Las imágenes de terceros deben utilizarse con licencia o permiso válido y respetando sus condiciones de atribución.</p><h3>9. Ley aplicable</h3><p>Se aplican las leyes de la República Dominicana, sin perjuicio de derechos irrenunciables del consumidor.</p>`},cookies:{t:'Política de Cookies y Tecnologías Similares',b:`<h3>1. Tecnologías utilizadas</h3><p>El sitio utiliza principalmente localStorage, sessionStorage e IndexedDB para carrito, preferencias, autenticación y sincronización. Esto no equivale necesariamente a cookies HTTP. También se cargan recursos externos como Firebase, mapas, fuentes y librerías.</p><h3>2. Analítica</h3><p>El tracker puede registrar IP, ciudad/región/país aproximados, ISP, navegador, sistema operativo, dispositivo, idioma, pantalla, referrer y actividad de sesión. <strong>No se inicia hasta que el visitante acepta la analítica.</strong></p><h3>3. Consentimiento</h3><p>En República Dominicana no debe asumirse automáticamente un régimen idéntico al europeo de consentimiento previo para cookies; no obstante, el tratamiento de datos personales y las obligaciones de información/consentimiento de la Ley 172-13 sí deben respetarse. Por prudencia, este sitio solicita autorización antes de activar analítica no esencial. Si se dirige a personas de la UE/EEE, debe realizarse una revisión específica de GDPR/ePrivacy.</p><h3>4. Preferencias</h3><p>La elección se guarda localmente. El usuario puede borrar los datos del sitio para restablecerla.</p>`},cod:{t:'Política de Contra Reembolso / Pago Contra Entrega',b:`<p>Contra reembolso significa que el cliente paga el importe confirmado al recibir el pedido, cuando Mundo Tecno J.E haya confirmado que esta modalidad está disponible para ese pedido y dirección.</p><h3>Condiciones</h3><ul><li>Confirmación previa del pedido.</li><li>Nombre, teléfono y dirección correctos.</li><li>Confirmación del monto antes de la entrega.</li><li>Comunicación previa de cualquier costo de delivery.</li><li>Conservación del comprobante.</li></ul><p>Esta política no limita los derechos del consumidor previstos por la normativa dominicana.</p>`}};
 window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-legal-title').textContent=d.t;document.getElementById('mtje-legal-updated').textContent='Última actualización: 9 de noviembre de 2026';document.getElementById('mtje-legal-body').innerHTML=d.b;document.getElementById('mtje-legal-modal').classList.add('open')};window.mtjeCloseLegal=()=>document.getElementById('mtje-legal-modal').classList.remove('open');window.mtjeSetAnalyticsConsent=g=>{try{localStorage.setItem('mtje_cookie_analytics',g?'granted':'denied');localStorage.setItem('mtje_cookie_consent_at',new Date().toISOString());localStorage.setItem('mtje_cookie_consent_version',window.mtjeConsentVersion)}catch(e){}document.getElementById('mtje-cookie-banner').hidden=true;if(g)location.reload()};window.addEventListener('DOMContentLoaded',()=>{let v=null;try{v=localStorage.getItem('mtje_cookie_analytics')}catch(e){}if(!v)document.getElementById('mtje-cookie-banner').hidden=false;document.querySelectorAll('img').forEach(i=>{if(!i.hasAttribute('alt'))i.alt=i.id&&i.id.toLowerCase().includes('logo')?'Mundo Tecno J.E':(i.src&&i.src.includes('unsplash')?'Imagen de producto o referencia visual':'Imagen informativa')});document.querySelectorAll('button,a').forEach(e=>{if(!e.getAttribute('aria-label')&&!e.textContent.trim()&&e.title)e.setAttribute('aria-label',e.title)})});})();
-</script>\n</body>
+</script>
+</body>
 </html>
