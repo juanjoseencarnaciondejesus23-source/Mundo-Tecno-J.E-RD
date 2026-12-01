@@ -8285,7 +8285,22 @@ function _tchatAddMessage(role, html, animate) {
     cont.scrollTop = cont.scrollHeight;
 }
 
+function _tchatSetBusy(busy) {
+    const inp = document.getElementById('tecno-chat-input');
+    if (!inp) return;
+    inp.classList.toggle('mtje-busy', !!busy);
+    inp.setAttribute('aria-busy', busy ? 'true' : 'false');
+    inp.placeholder = busy ? 'Tecno Bot está escribiendo…' : 'Escribe tu pregunta...';
+    if (!busy && _tchatOpen) {
+        const a = document.activeElement;
+        if (!a || a === document.body || a === inp || a.tagName === 'BUTTON') {
+            try { inp.focus({ preventScroll: true }); } catch (e) { inp.focus(); }
+        }
+    }
+}
+
 function _tchatShowTyping() {
+    _tchatSetBusy(true);
     const cont = document.getElementById('tecno-chat-messages');
     const t = document.createElement('div');
     t.id = 'tecno-typing';
@@ -8303,6 +8318,7 @@ function _tchatShowTyping() {
 function _tchatHideTyping() {
     const t = document.getElementById('tecno-typing');
     if(t) t.remove();
+    _tchatSetBusy(false);
 }
 
 // ============================================================
@@ -11152,6 +11168,38 @@ document.addEventListener('contextmenu', e => { if(e.target.tagName==='IMG') e.p
     cursor: pointer;
   }
   #tecno-chat-input { cursor: text !important; }
+</style>
+<style id="mtje-tecnobot-input-ready">
+  /* Campo del bot: estado normal, listo para escribir (foco) y ocupado (bot respondiendo) */
+  #tecno-chat-window #tecno-chat-input {
+    caret-color: #e9d5ff !important;          /* cursor visible sobre fondo oscuro */
+    border: 1.5px solid rgba(138,43,226,.30) !important;
+    transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease, opacity .15s ease !important;
+  }
+  #tecno-chat-window #tecno-chat-input::placeholder { color: #7f8aa3 !important; opacity: 1 !important; }
+  #tecno-chat-window #tecno-chat-input:focus {
+    border-color: #c084fc !important;
+    background: #0f1a30 !important;
+    box-shadow: 0 0 0 3px rgba(192,132,252,.38), 0 0 22px rgba(168,85,247,.45) !important;
+    animation: mtje-input-ready 1.8s ease-in-out infinite;
+  }
+  #tecno-chat-window #tecno-chat-input:focus::placeholder { color: #a9b3c9 !important; }
+  @keyframes mtje-input-ready {
+    0%,100% { box-shadow: 0 0 0 3px rgba(192,132,252,.38), 0 0 18px rgba(168,85,247,.35); }
+    50%     { box-shadow: 0 0 0 4px rgba(192,132,252,.55), 0 0 26px rgba(168,85,247,.60); }
+  }
+  /* Bot respondiendo: campo atenuado, no es momento de escribir */
+  #tecno-chat-window #tecno-chat-input.mtje-busy {
+    opacity: .55 !important;
+    border-style: dashed !important;
+    border-color: rgba(148,163,184,.45) !important;
+    box-shadow: none !important;
+    animation: none !important;
+    cursor: progress !important;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #tecno-chat-window #tecno-chat-input:focus { animation: none; }
+  }
 </style>
 <script id="mtje-tecnobot-input-focus-fix">
 (function () {
