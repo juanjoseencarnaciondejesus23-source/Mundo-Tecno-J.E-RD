@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ComputerStore", "name": "Mundo Tecno J.E", "description": "Laptops, PCs, monitores y accesorios en pesos dominicanos, cotizador de PC por componentes, diagnóstico en línea, servicio técnico y delivery en Santo Domingo.", "address": {"@type": "PostalAddress", "streetAddress": "Cruce de Manoguayabo #137, Plaza A & R", "addressLocality": "Santo Domingo", "addressCountry": "DO"}, "geo": {"@type": "GeoCoordinates", "latitude": 18.477, "longitude": -69.996}, "telephone": "+1-809-993-7908", "priceRange": "RD$", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00"}], "areaServed": "Santo Domingo, República Dominicana"}</script>
 
     <meta name="google-site-verification" content="lg9DvUs2RqUPaXsh-bNcyrpMxF3l4-DZ2J5XTd4AbTU" />
@@ -56,6 +57,7 @@
                     https://identitytoolkit.googleapis.com
                     https://securetoken.googleapis.com
                     https://firebasestorage.googleapis.com
+                    https://*.cloudfunctions.net
                     wss://*.firebaseio.com
                     https://ipapi.co
                     https://api.ipify.org
@@ -95,8 +97,9 @@
       })();
     </script>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap"></noscript>
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap"></noscript>
+</noscript>
+    <link rel="preload" as="style" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/></noscript>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
 <script>
 /* Mosaicos del mapa: se usa Esri World Street Map (no requiere API key ni referer).
@@ -1652,7 +1655,7 @@ function mtjeStreetLayer() {
         * { box-sizing: border-box; }
         body { font-family: 'DM Sans', sans-serif; transition: background 0.3s, color 0.3s; }
         h1,h2,h3,h4,h5 { font-family: 'Syne', sans-serif; }
-        .hero-bg { background: linear-gradient(rgba(10,15,30,0.85), rgba(10,15,30,0.97)), url('https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat; }
+        .hero-bg { background: linear-gradient(rgba(10,15,30,0.85), rgba(10,15,30,0.97)), url('https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=70&w=1280&auto=format&fit=crop') center/cover no-repeat; }
         .product-card { transition: all 0.3s cubic-bezier(0.4,0,0.2,1); }
         .product-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(37,99,235,0.15); }
         /* amazon-card base reset (detailed styles below in LUPA section) */
@@ -2498,7 +2501,7 @@ function mtjeStreetLayer() {
         /* ── HERO ENHANCEMENTS ── */
         .hero-bg {
             background: linear-gradient(135deg,rgba(5,8,20,0.92) 0%,rgba(10,20,50,0.88) 50%,rgba(5,8,20,0.95) 100%),
-                        url('https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat;
+                        url('https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=70&w=1280&auto=format&fit=crop') center/cover no-repeat;
             position: relative;
             overflow: hidden;
         }
@@ -2817,7 +2820,7 @@ function mtjeStreetLayer() {
          ULTRA PREMIUM VISUAL SYSTEM — Mundo Tecno J.E
          Next-level aesthetics: luxury dark tech brand identity
          ══════════════════════════════════════════════════════════════ -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&family=JetBrains+Mono:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&family=JetBrains+Mono:wght@400;700&display=swap"></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&family=JetBrains+Mono:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript></noscript>
     <style>
     /* ── DESIGN TOKENS ── */
     :root {
@@ -2997,7 +3000,7 @@ function mtjeStreetLayer() {
     .hero-bg {
         background:
             linear-gradient(160deg, rgba(4,7,18,0.97) 0%, rgba(7,12,30,0.93) 50%, rgba(3,6,15,0.98) 100%),
-            url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat !important;
+            url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=70&w=1280&auto=format&fit=crop') center/cover no-repeat !important;
     }
     /* Deep radial glows */
     .hero-bg::after {
@@ -4060,6 +4063,80 @@ window.mtjeConsentVersion="2026-11-09";
       })(window,document,'script','dataLayer','GTM-NQN5GSBQ');
     </script>
     <!-- End Google Tag Manager -->
+
+    <style id="mtje-perf">
+    /* ══ RENDIMIENTO: sin retrasos ni efectos que frenan la carga y el scroll ══ */
+    html { scroll-behavior: auto !important; }
+
+    /* 1) Las secciones aparecen al instante (antes: desvanecido de 0.7–0.8 s + retraso de hasta 0.5 s) */
+    .reveal, .reveal-left, .reveal-right,
+    .reveal-delay-1, .reveal-delay-2, .reveal-delay-3, .reveal-delay-4, .reveal-delay-5 {
+        opacity: 1 !important; transform: none !important; transition: none !important; transition-delay: 0s !important; will-change: auto !important;
+    }
+
+    /* 2) Desenfoque de fondo (backdrop-filter): era el mayor gasto de pintado (uno por tarjeta). Solo se conserva en la barra superior */
+    *, *::before, *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+    .backdrop-blur-md, .mtje-legal-nav { -webkit-backdrop-filter: blur(8px) !important; backdrop-filter: blur(8px) !important; }
+    #cart-sidebar, #cart-overlay, #tecno-chat-window { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+
+    /* 3) Animaciones decorativas infinitas que repintan sin parar */
+    .hero-particle { display: none !important; }
+    .hero-bg::before, #contacto::before, #inicio .inline-block, #inicio h2 span,
+    #whatsapp-float, #inicio [style*="scrollBounce"] { animation: none !important; }
+    /* El botón del Tecno Bot conserva todas sus animaciones (radar, robot y boca).
+       La boca se anima con transform (mismo movimiento que antes con ancho/alto, pero sin recalcular el diseño en cada fotograma) */
+    @keyframes mtjeMouthMoveT {
+        0%, 100% { transform: scale(.857, .667); }
+        35%      { transform: scale(1, 1.667); }
+        65%      { transform: scale(.571, .667); }
+    }
+    #tecno-chat-btn .mtje-bot-mouth { animation-name: mtjeMouthMoveT !important; transform-origin: left top !important; }
+    </style>
+
+    <style id="mtje-legibilidad">
+    /* ══ LEGIBILIDAD de las tarjetas del catálogo: letras más grandes y con más contraste ══ */
+    .amazon-card .card-category   { font-size: 12px !important; letter-spacing: .06em; }
+    .amazon-card .card-badge      { font-size: 11px !important; padding: 4px 9px !important; }
+    .amazon-card .card-zoom-hint,
+    .amazon-card .card-video-badge{ font-size: 11px !important; }
+    .amazon-card .card-title-btn  { font-size: 16px !important; font-weight: 700 !important; line-height: 1.3 !important; }
+
+    /* Descripción / especificaciones (antes 10.5 px en gris oscuro, casi invisible) */
+    .amazon-card .card-spec-row   { font-size: 14.5px !important; line-height: 1.45 !important; color: #cbd5e1 !important; align-items: flex-start !important; gap: 7px !important; margin-top: 3px; }
+    .amazon-card .card-spec-dot   { font-size: 9px !important; margin-top: .55em; flex-shrink: 0; }
+    .amazon-card .card-spec-txt   { overflow-wrap: anywhere; }
+    html:not(.dark) .amazon-card .card-spec-row { color: #334155 !important; }
+
+    .amazon-card .card-price-sym  { font-size: 16px !important; }
+    .amazon-card .card-price-num  { font-size: 28px !important; }
+    .amazon-card .card-old-price  { font-size: 13.5px !important; }
+    .amazon-card .card-save       { font-size: 13px !important; }
+    .amazon-card .card-stock-badge{ font-size: 13.5px !important; line-height: 1.35 !important; }
+
+    .amazon-card .btn-cart        { font-size: 14.5px !important; min-height: 46px; line-height: 1.2 !important; }
+    .amazon-card .btn-video       { font-size: 13.5px !important; min-height: 44px; line-height: 1.2 !important; white-space: normal !important; }
+    .amazon-card .btn-cart i, .amazon-card .btn-video i { font-size: 14px !important; }
+
+    /* ── Ventana de detalle del producto ── */
+    #product-detail-modal #pd-cat          { font-size: 13px !important; letter-spacing: .06em; padding: 5px 12px !important; }
+    #product-detail-modal .pd-title        { font-size: clamp(22px, 2.6vw, 28px) !important; line-height: 1.25 !important; }
+    #product-detail-modal #pd-stock .card-stock-badge { font-size: 15px !important; line-height: 1.35 !important; }
+    #product-detail-modal .pd-price-sym    { font-size: 20px !important; }
+    #product-detail-modal #pd-price        { font-size: 38px !important; }
+    #product-detail-modal #pd-old-price    { font-size: 15px !important; }
+    #product-detail-modal #pd-save         { font-size: 15px !important; }
+    #product-detail-modal .pd-desc         { font-size: 16.5px !important; line-height: 1.6 !important; color: #e2e8f0 !important; }
+    #product-detail-modal .pd-spec-item    { font-size: 16px !important; line-height: 1.5 !important; gap: 9px !important; color: #cbd5e1 !important; align-items: flex-start !important; }
+    #product-detail-modal .pd-spec-item span:last-child { font-size: 16px !important; color: #cbd5e1 !important; }
+    #product-detail-modal .pd-spec-dot     { font-size: 10px !important; margin-top: .5em; flex-shrink: 0; }
+    #product-detail-modal .pd-avail        { font-size: 15px !important; line-height: 1.4 !important; align-items: flex-start !important; }
+    #product-detail-modal .pd-avail i      { font-size: 14px !important; margin-top: .2em; }
+    #product-detail-modal .pd-video-label  { font-size: 15px !important; }
+    #product-detail-modal .pd-cta-btn      { font-size: 16.5px !important; min-height: 54px; line-height: 1.2 !important; }
+    html:not(.dark) #product-detail-modal .pd-desc,
+    html:not(.dark) #product-detail-modal .pd-spec-item,
+    html:not(.dark) #product-detail-modal .pd-spec-item span:last-child { color: #1e293b !important; }
+    </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 overflow-x-hidden">
 <!-- Google Tag Manager (noscript) -->
@@ -4162,11 +4239,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="space-y-2">
                     <div>
                         <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1">Nombre completo *</label>
-                        <input type="text" id="cliente-nombre-checkout" autocomplete="name" required aria-label="Nombre completo" placeholder="Ej: Juan Pérez" maxlength="80" class="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                        <input type="text" id="cliente-nombre-checkout" autocomplete="off" required aria-label="Nombre completo" placeholder="Ej: Juan Pérez" maxlength="80" class="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
                     </div>
                     <div>
                         <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1">Cédula/RNC (opcional)</label>
-                        <input type="text" id="cliente-cedula-checkout" placeholder="Ej: 001-0000000-0" maxlength="20" class="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                        <input type="text" id="cliente-cedula-checkout" autocomplete="off" placeholder="Ej: 001-0000000-0" maxlength="20" class="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
                     </div>
                 </div>
             </div>
@@ -4217,13 +4294,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div id="delivery-address-box" class="hidden mt-3">
                         <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1">Tu Dirección</label>
                         <div class="flex gap-2">
-                            <input type="text" id="delivery-address-input" autocomplete="street-address" aria-label="Dirección de entrega" placeholder="Ej: Calle 5, Los Alcarrizos..." class="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                            <input type="text" id="delivery-address-input" autocomplete="off" aria-label="Dirección de entrega" placeholder="Ej: Calle 5, Los Alcarrizos..." class="flex-1 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none">
                             <button onclick="detectarUbicacionDelivery()" id="btn-gps-delivery" title="Detectar mi ubicación actual" class="bg-emerald-600 text-white px-3 py-2 rounded-lg hover:bg-emerald-700 transition text-xs font-bold shrink-0 flex items-center gap-1"><i class="fa-solid fa-location-crosshairs"></i></button>
                             <button onclick="openMapForDelivery()" title="Abrir mapa" class="bg-blue-600 text-white px-3 py-2 rounded-lg hover:bg-blue-700 transition text-xs font-bold"><i class="fa-solid fa-map-location-dot"></i></button>
                         </div>
                         <div class="mt-2">
                             <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1"><i class="fa-solid fa-phone text-emerald-500 mr-1"></i> Tu Número de Contacto *</label>
-                            <input type="tel" id="delivery-phone-cliente" autocomplete="tel" inputmode="tel" aria-label="Número de contacto para delivery" placeholder="Ej: 809-555-1234" maxlength="20" class="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+                            <input type="tel" id="delivery-phone-cliente" autocomplete="off" inputmode="tel" aria-label="Número de contacto para delivery" placeholder="Ej: 809-555-1234" maxlength="20" class="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
                         </div>
                         <div id="map-container" class="mt-2 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700">
                             <div id="delivery-leaflet-map" style="width:100%;height:220px;border-radius:12px;"></div>
@@ -4683,7 +4760,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 onfocus="this.style.borderColor='#1D9E75'"
                 onblur="this.style.borderColor='#e2e8f0'"
                 onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendTecnoMessage();}">
-            <button id="mtje-voice-btn" type="button" onclick="MtjeVoice.toggle()" title="Voz del bot: activada" aria-label="Desactivar la voz del bot" aria-pressed="true"
+            <button id="mtje-voice-btn" type="button" onclick="MtjeVoice.menu()" title="Voz del bot: activada" aria-haspopup="dialog" aria-label="Desactivar la voz del bot" aria-pressed="true"
                 style="flex-shrink:0;width:42px;border:1.5px solid rgba(148,163,184,.4);background:rgba(148,163,184,.12);color:#1D9E75;border-radius:12px;cursor:pointer;font-size:16px;display:inline-flex;align-items:center;justify-content:center;transition:.15s;padding:0;">
                 <i class="fa-solid fa-volume-high"></i>
             </button>
@@ -4761,7 +4838,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                 </div>
                 <!-- En existencia -->
-                <div style="display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#16a34a;"><i class="fa-solid fa-circle-check" style="font-size:11px;"></i> Disponibilidad sujeta a confirmación del pedido</div>
+                <div class="pd-avail" style="display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#16a34a;"><i class="fa-solid fa-circle-check" style="font-size:11px;"></i> Disponibilidad sujeta a confirmación del pedido</div>
                 <!-- CTAs -->
                 <div style="display:flex;flex-direction:column;gap:8px;margin-top:4px;">
                     <button class="pd-cta-btn" id="pd-add-cart-btn"
@@ -5846,6 +5923,27 @@ function openMapForDelivery() {
     }, 60);
 }
 
+// Deja el formulario del carrito como nuevo: así los datos de una compra no aparecen en la siguiente
+function resetCheckoutForm() {
+    try {
+        ['cliente-nombre-checkout', 'cliente-cedula-checkout', 'delivery-address-input', 'delivery-phone-cliente'].forEach(function (id) {
+            var el = document.getElementById(id); if (el) el.value = '';
+        });
+        var consent = document.getElementById('checkout-privacy-consent'); if (consent) consent.checked = false;
+        // método de pago: de vuelta a Efectivo
+        var cash = document.querySelector('input[name="pay-method"][value="cash"]'); if (cash) cash.checked = true;
+        var cod = document.querySelector('input[name="pay-method"][value="cod"]'); if (cod) cod.checked = false;
+        if (typeof showPaymentSection === 'function') showPaymentSection('cash');
+        // entrega: sin opción elegida, sin dirección ni punto en el mapa
+        selectedDelivery = null;
+        ['opt-oficina', 'opt-delivery'].forEach(function (id) { var el = document.getElementById(id); if (el) el.classList.remove('selected'); });
+        var box = document.getElementById('delivery-address-box'); if (box) box.classList.add('hidden');
+        try { if (_deliveryMap && _deliveryMarker) _deliveryMap.removeLayer(_deliveryMarker); } catch (e) {}
+        _deliveryMarker = null; window._deliveryCoords = null;
+    } catch (e) { console.warn('No se pudo limpiar el formulario del carrito:', e); }
+}
+window.resetCheckoutForm = resetCheckoutForm;
+
 function checkoutCart() {
     if(!document.getElementById("checkout-privacy-consent")?.checked){alert("Debes aceptar los Términos y la Política de Privacidad para confirmar el pedido.");return;}
     if(isAdminLoggedIn) { alert('Estás en modo administrador. Cierra el panel para hacer un pedido como cliente.'); return; }
@@ -5938,6 +6036,9 @@ function checkoutCart() {
 
     // ── PASO 2: Mostrar confirmación al cliente SIN esperar nada ─────────
     mostrarConfirmacionPedido(pedido);
+
+    // Los datos del cliente ya están en 'pedido': se limpia el formulario para la próxima compra
+    resetCheckoutForm();
 
     // ── PASO 2.5: Generar y descargar la factura en PDF con los datos reales ──
     window._lastPedidoFactura = pedido;
@@ -7220,7 +7321,7 @@ function renderEditProductsList() {
     checkResyncBanner();
     el.innerHTML = productos.map(p=>`
         <div class="flex items-center gap-4 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-4 shadow-sm">
-            <img src="${p.img}" class="w-16 h-16 object-cover rounded-xl flex-shrink-0 border border-slate-100 dark:border-slate-700" onerror="this.src='https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=200&auto=format&fit=crop'">
+            <img src="${p.img}" class="w-16 h-16 object-cover rounded-xl flex-shrink-0 border border-slate-100 dark:border-slate-700" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=200&auto=format&fit=crop'">
             <div class="flex-1 min-w-0">
                 <p class="font-bold text-sm truncate">${Security.sanitize(p.nombre)}</p>
                 <p class="text-xs text-slate-400 mt-0.5">${p.categoria} • <span class="text-blue-600 dark:text-blue-400 font-bold">RD$ ${p.precio.toLocaleString()}</span></p>
@@ -7445,7 +7546,7 @@ async function saveEditProduct() {
 function renderPricesTable() {
     document.getElementById('prices-table').innerHTML = productos.map(p=>`
         <div class="flex items-center gap-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4">
-            <img src="${p.img}" class="w-12 h-12 object-cover rounded-lg flex-shrink-0" onerror="this.src='https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=200&auto=format&fit=crop'">
+            <img src="${p.img}" class="w-12 h-12 object-cover rounded-lg flex-shrink-0" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=200&auto=format&fit=crop'">
             <div class="flex-1 min-w-0">
                 <p class="font-bold text-sm truncate">${Security.sanitize(p.nombre)}</p>
                 <p class="text-xs text-slate-400">${p.categoria}</p>
@@ -8076,10 +8177,10 @@ function displayProducts(list) {
             <!-- Zona imagen con lupa -->
             <div class="card-img-wrap" style="padding:14px;aspect-ratio:1/1;position:relative;">
                 <img src="${p.img}" alt="${Security.sanitize(p.nombre)}" width="600" height="600" decoding="async" loading="lazy" class="prod-img"
-                    onerror="this.src='https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=600&auto=format&fit=crop'">
+                    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=600&auto=format&fit=crop'">
                 ${offer?`<div class="card-badge" style="background:#CC0C39;color:#fff;">-${pct}% OFF</div>`
                        :(p.tag?`<div class="card-badge" style="background:#1a2b4a;color:#1D9E75;border:1px solid #1D9E75;">${Security.sanitize(p.tag)}</div>`:'') }
-                ${p.video?`<div style="position:absolute;top:10px;right:10px;background:rgba(37,99,235,0.88);color:#fff;font-size:9px;font-weight:800;padding:4px 9px;border-radius:20px;display:flex;align-items:center;gap:4px;backdrop-filter:blur(4px);z-index:3;"><i class="fa-solid fa-circle-play"></i> Video</div>`:''}
+                ${p.video?`<div class="card-video-badge" style="position:absolute;top:10px;right:10px;background:rgba(37,99,235,0.88);color:#fff;font-size:9px;font-weight:800;padding:4px 9px;border-radius:20px;display:flex;align-items:center;gap:4px;backdrop-filter:blur(4px);z-index:3;"><i class="fa-solid fa-circle-play"></i> Video</div>`:''}
                 <div style="position:absolute;bottom:8px;right:8px;background:rgba(29,158,117,0.92);color:#fff;font-size:9px;font-weight:800;padding:3px 8px;border-radius:20px;display:flex;align-items:center;gap:4px;opacity:0;transition:opacity 0.2s;" class="card-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Zoom</div>
             </div>
             <!-- Info -->
@@ -8088,7 +8189,7 @@ function displayProducts(list) {
                 <h3 class="card-title"><button type="button" class="card-title-btn" onclick="event.stopPropagation();openProductDetail(${p.id})" aria-label="Ver detalles de ${Security.sanitize(p.nombre)}">${Security.sanitize(p.nombre)}</button></h3>
                 <!-- Mini specs -->
                 <div style="margin-top:2px;">
-                    ${specBullets.map(s=>`<div style="display:flex;align-items:center;gap:5px;font-size:10.5px;color:#64748b;line-height:1.5;"><span style="color:#1D9E75;font-size:8px;">●</span><span>${s}</span></div>`).join('')}
+                    ${specBullets.map(s=>`<div class="card-spec-row" style="display:flex;align-items:center;gap:5px;font-size:10.5px;color:#64748b;line-height:1.5;"><span class="card-spec-dot" style="color:#1D9E75;font-size:8px;">●</span><span class="card-spec-txt">${s}</span></div>`).join('')}
                 </div>
                 <hr class="card-divider">
                 
@@ -8098,7 +8199,7 @@ function displayProducts(list) {
                     <div class="card-price-main">
                         <span class="card-price-sym" style="font-size:13px;align-self:flex-start;margin-top:4px;">RD$</span>
                         <span class="card-price-num">${_pf(p).toLocaleString()}</span>
-                        ${offer?`<span style="font-size:11px;font-weight:800;color:#16a34a;align-self:center;margin-left:4px;">Ahorra RD$ ${(oldPrice-_pf(p)).toLocaleString()}</span>`:''}
+                        ${offer?`<span class="card-save" style="font-size:11px;font-weight:800;color:#16a34a;align-self:center;margin-left:4px;">Ahorra RD$ ${(oldPrice-_pf(p)).toLocaleString()}</span>`:''}
                     </div>
                     ${stockBadgeHTML(p)}
                 </div>
@@ -9072,7 +9173,7 @@ async function _sendTecnoMessageWithText(text) {
     _tchatAddMessage('user', Security.sanitize(text));
     _tchatTyping = true;
     _tchatShowTyping();
-    await new Promise(r => setTimeout(r, 350 + Math.random() * 450));
+    await new Promise(r => setTimeout(r, 60));
     _tchatHideTyping();
     _tchatTyping = false;
     let resp;
@@ -9083,7 +9184,7 @@ async function _sendTecnoMessageWithText(text) {
     }
     _ultimaRespuestaBot = resp;
     _tchatAddMessage('bot', resp);
-    setTimeout(_tchatRenderQuickReplies, 400);
+    setTimeout(_tchatRenderQuickReplies, 0);
 }
 
 async function sendTecnoMessage() {
@@ -9937,7 +10038,7 @@ document.addEventListener('contextmenu', e => { if(e.target.tagName==='IMG') e.p
                     const target = parseInt(el.dataset.target);
                     const suffix = el.dataset.suffix || '';
                     let current = 0;
-                    const step = Math.max(1, Math.ceil(target / 60));
+                    const step = Math.max(1, target);   // sin conteo animado
                     const interval = setInterval(() => {
                         current = Math.min(current + step, target);
                         el.textContent = current + (target === 98 ? '%' : '+') + suffix;
@@ -11313,30 +11414,41 @@ window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-leg
   #tecno-chat-window #mtje-voice-btn.mtje-speaking { border-color: #1D9E75 !important; animation: mtje-voice-pulse 1.1s ease-in-out infinite; }
   @keyframes mtje-voice-pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(29,158,117,.55); } 50% { box-shadow: 0 0 0 6px rgba(29,158,117,0); } }
   @media (prefers-reduced-motion: reduce) { #tecno-chat-window #mtje-voice-btn.mtje-speaking { animation: none; } }
+  #mtje-voice-menu label { display: block; margin: 9px 0 3px; font-weight: 700; color: #cbd5e1; }
+  #mtje-voice-menu select { width: 100%; background: #1e293b; color: #e2e8f0; border: 1px solid rgba(148,163,184,.4); border-radius: 8px; padding: 7px 8px; font: inherit; }
+  #mtje-voice-menu .mv-row { display: flex; align-items: center; gap: 8px; margin: 0 !important; cursor: pointer; }
+  #mtje-voice-menu .mv-row input { width: 16px; height: 16px; accent-color: #1D9E75; }
+  #mtje-voice-menu .mv-btns { display: flex; gap: 8px; margin-top: 12px; }
+  #mtje-voice-menu .mv-btns button { flex: 1; border-radius: 9px; padding: 8px 10px; font: 700 12px 'DM Sans', sans-serif; cursor: pointer; }
+  #mtje-voice-menu .mv-p { background: linear-gradient(135deg,#1a2b4a,#1D9E75); color: #fff; border: 0; }
+  #mtje-voice-menu .mv-s { background: transparent; color: #cbd5e1; border: 1px solid rgba(148,163,184,.4); }
+  #mtje-voice-menu .mv-note { margin-top: 9px; font-size: 11px; color: #94a3b8; }
+  #mtje-voice-menu select:focus-visible, #mtje-voice-menu button:focus-visible, #mtje-voice-menu input:focus-visible { outline: 2px solid #c084fc; outline-offset: 2px; }
 </style>
 <script id="mtje-tecnobot-voice">
-/* Tecno Bot — voz (Web Speech API).
-   Lee cada respuesta en español con la voz más natural disponible en el dispositivo, con ritmo y
-   entonación humanos (pausas entre ideas, tono distinto en preguntas y exclamaciones) y convirtiendo
-   el HTML del mensaje en texto hablado: sin emojis ni botones, y con precios, horas, teléfonos y siglas
-   dichos como se leen en español. */
+/* Tecno Bot — voz.
+   1) Voz neuronal en la nube (Cloud Function "tecnoBotVoz"): suena como una persona. Si no está disponible,
+   2) voz del navegador: se elige la más natural del dispositivo, con ritmo y pausas humanas.
+   El visitante puede elegir la voz, la velocidad y silenciar desde el botón del altavoz. */
+window.MTJE_TTS_URL = (typeof window.MTJE_TTS_URL === 'string') ? window.MTJE_TTS_URL
+  : 'https://us-central1-mundo-tecno-4d55e.cloudfunctions.net/tecnoBotVoz';   // vacío ('') = solo voz del navegador
 (function () {
   'use strict';
   var synth = window.speechSynthesis;
-  var KEY = 'mtje_bot_voice';
-  var MAX_CHARS = 460;          // respuestas largas: se lee el inicio y se remite a la pantalla
-  var MAX_ROWS  = 3;            // en listas de productos se leen las primeras opciones
+  var K_ON = 'mtje_bot_voice', K_NAME = 'mtje_bot_voice_name', K_RATE = 'mtje_bot_voice_rate';
+  var MAX_CHARS = 460, MAX_ROWS = 3;
   var enabled = true, speaking = false, token = 0, voice = null, timer = null, watchdog = null;
+  var userName = '', userRate = 1, curAudio = null, cloudDownUntil = 0, cache = {};
+  function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {} return null; }
+  if (ls(K_ON) === 'off') enabled = false;
+  userName = ls(K_NAME) || '';
+  userRate = parseFloat(ls(K_RATE)) || 1;
 
-  try { if (localStorage.getItem(KEY) === 'off') enabled = false; } catch (e) {}
-
-  /* ---------- elegir la voz más humana en español ---------- */
-  // Voces "de novedad" de macOS/iOS y voces claramente robóticas: se evitan
+  /* ---------- elegir la voz más humana del navegador ---------- */
   var BAD = /\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|ralph|junior|kathy)\b/i;
   function scoreVoice(v) {
     var l = String(v.lang || '').replace('_', '-').toLowerCase(), n = v.name || '', s = 0;
     if (BAD.test(n)) return -100;
-    // calidad: las voces neuronales / "naturales" suenan mucho más humanas
     if (/natural/i.test(n)) s += 120;
     else if (/neural|neuronal/i.test(n)) s += 110;
     else if (/premium|enhanced|mejorad|siri/i.test(n)) s += 95;
@@ -11344,26 +11456,27 @@ window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-leg
     else if (/google/i.test(n)) s += 60;
     if (/(paulina|mónica|monica|jorge|diego|juan|dalia|ramona|emilio|elvira|alvaro|álvaro|paloma|salome|salomé|gonzalo|lupe|tomás|tomas|catalina|marisol)/i.test(n)) s += 8;
     if (v.localService === false) s += 6;
-    // acento: preferimos el dominicano y el latinoamericano al de España
     if (l === 'es-do') s += 40;
     else if (/^es-(us|419|mx|co|pr|ve|cu|ar|cl|pe|ec|gt|hn|sv|ni|pa|bo|py|uy|cr)/.test(l)) s += 30;
     else if (l === 'es-es') s += 15;
     else s += 5;
     return s;
   }
+  function esVoices() {
+    if (!synth) return [];
+    return (synth.getVoices() || []).filter(function (v) { return /^es([-_]|$)/i.test(v.lang) && scoreVoice(v) > -50; })
+      .sort(function (a, b) { return scoreVoice(b) - scoreVoice(a); });
+  }
   function pickVoice() {
-    if (!synth) return null;
-    var vs = (synth.getVoices() || []).filter(function (v) { return /^es([-_]|$)/i.test(v.lang) && scoreVoice(v) > -50; });
-    if (!vs.length) return null;
-    vs.sort(function (a, b) { return scoreVoice(b) - scoreVoice(a); });
-    return vs[0];
+    var vs = esVoices();
+    if (userName) { for (var i = 0; i < vs.length; i++) if (vs[i].name === userName) return vs[i]; }
+    return vs[0] || null;
   }
   function refreshVoice() { voice = pickVoice(); }
   if (synth) {
     refreshVoice();
-    if (synth.addEventListener) synth.addEventListener('voiceschanged', refreshVoice);
-    else synth.onvoiceschanged = refreshVoice;
-    setTimeout(refreshVoice, 600); setTimeout(refreshVoice, 2000);   // algunos navegadores cargan las voces tarde
+    if (synth.addEventListener) synth.addEventListener('voiceschanged', refreshVoice); else synth.onvoiceschanged = refreshVoice;
+    setTimeout(refreshVoice, 600); setTimeout(refreshVoice, 2000);
   }
 
   /* ---------- HTML del mensaje → texto para hablar ---------- */
@@ -11372,19 +11485,15 @@ window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-leg
     var box = document.createElement('div');
     box.innerHTML = String(html || '');
     box.querySelectorAll('script,style,img,svg,s,del,iframe').forEach(function (n) { n.remove(); });
-
-    // Listas de productos: "La primera es X, a N pesos." y solo las primeras; el resto, en pantalla
     var rows = Array.prototype.slice.call(box.querySelectorAll('button[style*="width:100%"]'));
     var extra = Math.max(0, rows.length - MAX_ROWS), noteDone = false;
     rows.forEach(function (r, i) {
       if (i < MAX_ROWS) {
         var bs = r.querySelectorAll('b');
-        var name = bs[0] ? bs[0].textContent.trim() : '';
-        var price = bs[1] ? bs[1].textContent.trim() : '';
+        var name = bs[0] ? bs[0].textContent.trim() : '', price = bs[1] ? bs[1].textContent.trim() : '';
         var s = document.createElement('div');
         s.textContent = ORD[i] + ' es ' + name + (price ? ', a ' + price : '') + '.';
-        r.replaceWith(s);
-        s.before('\n');
+        r.replaceWith(s); s.before('\n');
         if (extra && i === MAX_ROWS - 1 && !noteDone) {
           noteDone = true;
           var m = document.createElement('div');
@@ -11393,46 +11502,33 @@ window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-leg
         }
       } else { r.remove(); }
     });
-
-    // Botones de acción y filas de etiquetas: no se leen
     box.querySelectorAll('button').forEach(function (n) { n.remove(); });
     box.querySelectorAll('div[style*="flex-wrap:wrap"]').forEach(function (n) { n.remove(); });
-
     box.querySelectorAll('br').forEach(function (n) { n.replaceWith('\n'); });
     box.querySelectorAll('div,p,li,tr,h1,h2,h3,h4,h5,h6').forEach(function (n) { n.insertAdjacentText('beforeend', '\n'); });
     return box.textContent.split(/\n+/).map(function (l) { return l.trim(); }).filter(Boolean);
   }
-
   function hourWords(h, m, ap) {
     h = parseInt(h, 10); m = parseInt(m, 10);
-    var part;
-    if (ap === 'AM') part = 'de la mañana';
-    else if (h === 12) part = 'del mediodía';
-    else if (h >= 1 && h <= 6) part = 'de la tarde';
-    else part = 'de la noche';
+    var part = ap === 'AM' ? 'de la mañana' : (h === 12 ? 'del mediodía' : (h >= 1 && h <= 6 ? 'de la tarde' : 'de la noche'));
     return h + (m ? ' y ' + (m < 10 ? '0' + m : m) : '') + ' ' + part;
   }
   function ap(c) { return c.toUpperCase() === 'A' ? 'AM' : 'PM'; }
-
   function normalize(line) {
     var s = line;
     s = s.replace(/https?:\/\/\S+/gi, '');
     s = s.replace(/([\w.\-]+)@([\w\-]+)\.([a-z.]+)/gi, function (_, a, b, c) { return a.replace(/\./g, ' punto ') + ' arroba ' + b + ' punto ' + c.replace(/\./g, ' punto '); });
-    s = s.replace(/([0-9])\uFE0F?\u20E3/g, '$1. ');                       // 1️⃣ → "1."
-    s = s.replace(/\b(\d{3})[-\s](\d{3})[-\s](\d{4})\b/g, function (_, a, b, c) { return [a, b, c].map(function (g) { return g.split('').join(' '); }).join(', '); }); // teléfonos
-    s = s.replace(/(\d{1,2}):(\d{2})\s*([AaPp])\.?\s?[Mm]\.?\s*[–\-]\s*(\d{1,2}):(\d{2})\s*([AaPp])\.?\s?[Mm]\.?/g, function (_, h1, m1, a1, h2, m2, a2) {
-      return 'de ' + hourWords(h1, m1, ap(a1)) + ' a ' + hourWords(h2, m2, ap(a2));
-    });
+    s = s.replace(/([0-9])\uFE0F?\u20E3/g, '$1. ');
+    s = s.replace(/\b(\d{3})[-\s](\d{3})[-\s](\d{4})\b/g, function (_, a, b, c) { return [a, b, c].map(function (g) { return g.split('').join(' '); }).join(', '); });
+    s = s.replace(/(\d{1,2}):(\d{2})\s*([AaPp])\.?\s?[Mm]\.?\s*[–\-]\s*(\d{1,2}):(\d{2})\s*([AaPp])\.?\s?[Mm]\.?/g, function (_, h1, m1, a1, h2, m2, a2) { return 'de ' + hourWords(h1, m1, ap(a1)) + ' a ' + hourWords(h2, m2, ap(a2)); });
     s = s.replace(/(\d{1,2}):(\d{2})\s*([AaPp])\.?\s?[Mm]\.?/g, function (_, h, m, a) { return hourWords(h, m, ap(a)); });
     s = s.replace(/\b(\d{1,2})\s*([AaPp])\.?\s?[Mm]\b\.?/g, function (_, h, a) { return hourWords(h, 0, ap(a)); });
     s = s.replace(/Lun\s*[–\-]\s*Vie\w*/gi, 'lunes a viernes').replace(/Lun\s*[–\-]\s*S[aá]b\w*/gi, 'lunes a sábado');
     s = s.replace(/24\s*\/\s*7/g, 'las 24 horas');
     s = s.replace(/(?:RD|US)?\$\s?(\d(?:[\d.,]*\d)?)/gi, function (m, n) { return n + (/^us/i.test(m) ? ' dólares' : ' pesos'); });
-    s = s.replace(/\b\d{1,3}(?:,\d{3})+(?:\.\d+)?\b/g, function (n) { return n.replace(/,/g, ''); }); // 27,000 → 27000
-    s = s.replace(/(\d+)\s*%/g, '$1 por ciento');
-    s = s.replace(/#\s?(\d+)/g, 'número $1');
-    s = s.replace(/\bJ\.E\b/g, 'Jota E');
-    s = s.replace(/WhatsApp/gi, 'Guásap').replace(/Wi-?Fi/gi, 'guifi');
+    s = s.replace(/\b\d{1,3}(?:,\d{3})+(?:\.\d+)?\b/g, function (n) { return n.replace(/,/g, ''); });
+    s = s.replace(/(\d+)\s*%/g, '$1 por ciento').replace(/#\s?(\d+)/g, 'número $1');
+    s = s.replace(/\bJ\.E\b/g, 'Jota E').replace(/WhatsApp/gi, 'Guásap').replace(/Wi-?Fi/gi, 'guifi');
     s = s.replace(/\bPCs\b/g, 'pe ces').replace(/\bPC\b/g, 'pe ce');
     s = s.replace(/\b(\d+)\s*GB\b/gi, '$1 gigas').replace(/\b(\d+)\s*TB\b/gi, '$1 teras').replace(/\b(\d+)\s*MB\b/gi, '$1 megas');
     s = s.replace(/\bSSD\b/g, 'ese ese de').replace(/\bHDD\b/g, 'hache de de').replace(/\bGPU\b/g, 'ge pe u').replace(/\bCPU\b/g, 'ce pe u')
@@ -11441,13 +11537,11 @@ window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-leg
     s = s.replace(/[→➜➡⇒►▶]/g, ', ').replace(/[·•|]/g, ', ').replace(/\s[—–-]\s/g, ', ').replace(/[—–]/g, ', ');
     s = s.replace(/[()\[\]{}"“”«»*_~`<>^]/g, ', ');
     s = s.replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\uFE0F\u200D\u20E3\u2B50\u2705\u274C]/gu, '');
-    s = s.replace(/\b[A-ZÁÉÍÓÚÑ]{4,}\b/g, function (w) { return w.toLowerCase(); })      // "PASO" → "paso" (no se deletrea)
+    s = s.replace(/\b[A-ZÁÉÍÓÚÑ]{4,}\b/g, function (w) { return w.toLowerCase(); })
          .replace(/\b(DE|EN|LA|EL|UN|AL|NO|SI|DEL|LOS|LAS|UNA)\b/g, function (w) { return w.toLowerCase(); });
     s = s.replace(/\.{2,}|…/g, '.').replace(/\s*,\s*(,\s*)+/g, ', ').replace(/,\s*([:;.!?])/g, '$1').replace(/\s+([,.;:!?])/g, '$1').replace(/^[,\s.:;]+/, '').replace(/\s+/g, ' ').trim();
     return s;
   }
-
-  // Devuelve el texto hablado: una línea por idea (cada línea = una pausa más larga al hablar)
   function toSpeech(html) {
     var lines = htmlToLines(html).map(normalize).filter(function (l) { return /[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]/.test(l); });
     lines = lines.map(function (l) { return /[.!?:;]$/.test(l) ? l : l + '.'; });
@@ -11457,22 +11551,17 @@ window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-leg
       if (len + l.length <= MAX_CHARS) { out.push(l); len += l.length; continue; }
       var room = MAX_CHARS - len, sent = l.split(/(?<=[.!?])\s+/), acc = '';
       for (var j = 0; j < sent.length && (acc + ' ' + sent[j]).trim().length <= room; j++) acc = (acc + ' ' + sent[j]).trim();
-      if (acc) out.push(acc);
-      else if (!out.length) out.push(l.slice(0, MAX_CHARS).replace(/\s+\S*$/, '') + '.');
+      if (acc) out.push(acc); else if (!out.length) out.push(l.slice(0, MAX_CHARS).replace(/\s+\S*$/, '') + '.');
       cut = true; break;
     }
     if (cut) out.push('El resto lo puedes leer en pantalla.');
     return out.join('\n');
   }
-
-  /* ---------- plan de lectura: frases cortas + pausas naturales ---------- */
-  function plan(text) {
+  function plan(text, max) {
     var items = [];
     text.split('\n').forEach(function (line) {
       var parts = line.split(/(?<=[.!?:;])\s+/), cur = '', group = [];
-      parts.forEach(function (p) {
-        if (cur && (cur + ' ' + p).length > 130) { group.push(cur); cur = p; } else cur = (cur ? cur + ' ' : '') + p;
-      });
+      parts.forEach(function (p) { if (cur && (cur + ' ' + p).length > max) { group.push(cur); cur = p; } else cur = (cur ? cur + ' ' : '') + p; });
       if (cur) group.push(cur);
       group.forEach(function (c, i) { items.push({ t: c, last: i === group.length - 1 }); });
     });
@@ -11480,35 +11569,33 @@ window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-leg
   }
   function prosody(u, txt, isLast) {
     var end = txt.slice(-1), r = 1.0, p = 1.0;
-    if (end === '?') { p = 1.07; r = 0.98; }                   // pregunta: tono un poco más alto
-    else if (end === '!') { p = 1.05; r = 1.04; }              // exclamación: más viva
-    else if (end === ':') { r = 0.97; }                        // anuncia algo: más pausada
-    else if (isLast) { p = 0.98; r = 0.97; }                   // cierre de idea: baja y desacelera
-    r += (Math.random() - 0.5) * 0.04; p += (Math.random() - 0.5) * 0.03;   // variación mínima: evita lo monótono
-    u.rate = Math.max(0.85, Math.min(1.15, r * 0.99));
-    u.pitch = Math.max(0.9, Math.min(1.15, p));
+    if (end === '?') { p = 1.07; r = 0.98; } else if (end === '!') { p = 1.05; r = 1.04; } else if (end === ':') { r = 0.97; } else if (isLast) { p = 0.98; r = 0.97; }
+    r += (Math.random() - 0.5) * 0.04; p += (Math.random() - 0.5) * 0.03;
+    u.rate = Math.max(0.7, Math.min(1.4, r * 0.99 * userRate)); u.pitch = Math.max(0.9, Math.min(1.15, p));
   }
 
-  /* ---------- reproducción ---------- */
+  /* ---------- estado visual ---------- */
   function setUi() {
     var b = document.getElementById('mtje-voice-btn');
     if (!b) return;
     b.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-    b.title = enabled ? 'Voz del bot: activada (clic para silenciar)' : 'Voz del bot: silenciada (clic para activar)';
-    b.setAttribute('aria-label', enabled ? 'Silenciar la voz del bot' : 'Activar la voz del bot');
+    b.title = enabled ? 'Voz del bot: activada (clic para opciones)' : 'Voz del bot: silenciada (clic para opciones)';
+    b.setAttribute('aria-label', enabled ? 'Opciones de voz del bot (activada)' : 'Opciones de voz del bot (silenciada)');
     b.innerHTML = '<i class="fa-solid ' + (enabled ? 'fa-volume-high' : 'fa-volume-xmark') + '"></i>';
     b.classList.toggle('mtje-speaking', enabled && speaking);
   }
   function clearTimers() { clearTimeout(timer); clearTimeout(watchdog); timer = watchdog = null; }
-
   function stop() {
     token++; speaking = false; clearTimers();
+    try { if (curAudio) { curAudio.onended = curAudio.onerror = null; curAudio.pause(); curAudio = null; } } catch (e) {}
     try { if (synth) synth.cancel(); } catch (e) {}
     setUi();
   }
 
-  function playFrom(items, i, my) {
+  /* ---------- voz del navegador ---------- */
+  function playBrowser(items, i, my) {
     if (my !== token) return;
+    if (!synth) { speaking = false; setUi(); return; }
     if (i >= items.length) { speaking = false; setUi(); return; }
     var it = items[i], u = new SpeechSynthesisUtterance(it.t), advanced = false;
     if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = 'es-ES';
@@ -11516,54 +11603,134 @@ window.mtjeOpenLegal=k=>{let d=L[k]||L.privacy;document.getElementById('mtje-leg
     function next() {
       if (advanced || my !== token) return;
       advanced = true; clearTimeout(watchdog);
-      timer = setTimeout(function () { playFrom(items, i + 1, my); }, it.last ? 320 : 110);   // pausa entre ideas / entre frases
+      timer = setTimeout(function () { playBrowser(items, i + 1, my); }, it.last ? 320 : 110);
     }
     u.onstart = function () { if (my === token) { speaking = true; setUi(); } };
     u.onend = next; u.onerror = next;
-    watchdog = setTimeout(next, 3500 + it.t.length * 110);    // por si el navegador nunca avisa el final
+    watchdog = setTimeout(next, 3500 + it.t.length * 110);
     try { synth.speak(u); } catch (e) { next(); }
   }
 
+  /* ---------- voz neuronal en la nube ---------- */
+  function cloudOn() { return !!window.MTJE_TTS_URL && Date.now() > cloudDownUntil; }
+  function fetchAudio(text) {
+    if (cache[text]) return cache[text];
+    var ctl = ('AbortController' in window) ? new AbortController() : null, to = setTimeout(function () { if (ctl) ctl.abort(); }, 8000);
+    var pr = fetch(window.MTJE_TTS_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: text }), signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { clearTimeout(to); if (!r.ok) throw new Error('TTS ' + r.status); return r.blob(); })
+      .then(function (b) { if (!b || !b.size) throw new Error('TTS vacío'); return URL.createObjectURL(b); });
+    pr.catch(function () { clearTimeout(to); delete cache[text]; });
+    cache[text] = pr;
+    return pr;
+  }
+  function playCloud(items, i, my, started) {
+    if (my !== token) return;
+    if (i >= items.length) { speaking = false; setUi(); return; }
+    var it = items[i];
+    var cur = fetchAudio(it.t);
+    if (items[i + 1]) fetchAudio(items[i + 1].t).catch(function () {});          // precarga la siguiente frase
+    cur.then(function (url) {
+      if (my !== token) return;
+      var a = new Audio(url); curAudio = a; a.playbackRate = userRate;
+      a.onplaying = function () { if (my === token) { speaking = true; setUi(); } };
+      a.onended = function () { if (my !== token) return; timer = setTimeout(function () { playCloud(items, i + 1, my, true); }, it.last ? 260 : 90); };
+      a.onerror = function () { fallback(items, i, my); };
+      var pl = a.play(); if (pl && pl.catch) pl.catch(function () { fallback(items, i, my); });
+    }).catch(function () { fallback(items, i, my); });
+  }
+  function fallback(items, i, my) {                 // la nube falló: se sigue con la voz del navegador
+    if (my !== token) return;
+    cloudDownUntil = Date.now() + 10 * 60 * 1000;
+    playBrowser(items, i, my);
+  }
+
   function speak(html) {
-    if (!synth || !enabled || (typeof _tchatOpen !== 'undefined' && !_tchatOpen)) return;
+    if (!enabled || (typeof _tchatOpen !== 'undefined' && !_tchatOpen)) return;
+    if (!synth && !window.MTJE_TTS_URL) return;
     var text = toSpeech(html);
     if (!text) return;
-    var my = ++token, items = plan(text);
+    var my = ++token;
     clearTimers();
-    try { synth.cancel(); } catch (e) {}
+    try { if (curAudio) { curAudio.onended = curAudio.onerror = null; curAudio.pause(); } if (synth) synth.cancel(); } catch (e) {}
     timer = setTimeout(function () {
       if (my !== token) return;
-      try { synth.resume(); } catch (e) {}
-      playFrom(items, 0, my);
+      try { if (synth) synth.resume(); } catch (e) {}
+      if (cloudOn()) playCloud(plan(text, 220), 0, my); else playBrowser(plan(text, 130), 0, my);
     }, 120);
   }
 
-  function toggle() {
-    enabled = !enabled;
-    try { localStorage.setItem(KEY, enabled ? 'on' : 'off'); } catch (e) {}
-    if (!enabled) stop();
-    setUi();
+  /* ---------- menú de voz ---------- */
+  function buildMenu() {
+    var w = document.getElementById('tecno-chat-window');
+    if (!w || document.getElementById('mtje-voice-menu')) return document.getElementById('mtje-voice-menu');
+    var m = document.createElement('div');
+    m.id = 'mtje-voice-menu'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-label', 'Opciones de voz');
+    m.style.cssText = "display:none;position:absolute;right:10px;bottom:68px;width:268px;z-index:6;background:#0f172a;color:#e2e8f0;border:1px solid rgba(148,163,184,.35);border-radius:14px;padding:13px;box-shadow:0 12px 34px rgba(0,0,0,.45);font:12.5px/1.35 'DM Sans',sans-serif;";
+    m.innerHTML = '<div style="font:800 13px Syne,sans-serif;margin-bottom:9px;">Voz del bot</div>' +
+      '<label class="mv-row"><input type="checkbox" id="mv-on"> Leer las respuestas en voz alta</label>' +
+      '<label for="mv-voice">Voz</label><select id="mv-voice"></select>' +
+      '<label for="mv-rate">Velocidad</label><select id="mv-rate"><option value="0.88">Lenta</option><option value="1">Normal</option><option value="1.12">Rápida</option></select>' +
+      '<div class="mv-note" id="mv-note"></div>' +
+      '<div class="mv-btns"><button type="button" class="mv-p" id="mv-test">▶ Probar</button><button type="button" class="mv-s" id="mv-close">Cerrar</button></div>';
+    w.appendChild(m);
+    // Escape cierra solo este menú (el gestor de diálogos del sitio cerraría todo el chat): se atiende en la fase de captura
+    window.addEventListener('keydown', function (e) {
+      var mm = document.getElementById('mtje-voice-menu');
+      if (e.key === 'Escape' && mm && mm.style.display === 'block') {
+        e.stopImmediatePropagation(); e.preventDefault(); closeMenu();
+        var b = document.getElementById('mtje-voice-btn'); if (b) b.focus();
+      }
+    }, true);
+    m.querySelector('#mv-on').addEventListener('change', function (e) { enabled = e.target.checked; ls(K_ON, enabled ? 'on' : 'off'); if (!enabled) stop(); setUi(); });
+    m.querySelector('#mv-voice').addEventListener('change', function (e) { userName = e.target.value; ls(K_NAME, userName); refreshVoice(); });
+    m.querySelector('#mv-rate').addEventListener('change', function (e) { userRate = parseFloat(e.target.value) || 1; ls(K_RATE, String(userRate)); });
+    m.querySelector('#mv-test').addEventListener('click', function () {
+      var on = enabled; enabled = true; speak('Hola, soy Tecno Bot, el asistente de Mundo Tecno. ¿En qué te puedo ayudar hoy?'); enabled = on;
+    });
+    m.querySelector('#mv-close').addEventListener('click', closeMenu);
+    document.addEventListener('pointerdown', function (e) {
+      var mm = document.getElementById('mtje-voice-menu'), b = document.getElementById('mtje-voice-btn');
+      if (mm && mm.style.display !== 'none' && !mm.contains(e.target) && !(b && b.contains(e.target))) closeMenu();
+    }, true);
+    return m;
   }
+  function fillMenu() {
+    var m = buildMenu(); if (!m) return;
+    m.querySelector('#mv-on').checked = enabled;
+    var sel = m.querySelector('#mv-voice'), vs = esVoices(), auto = pickVoice();
+    sel.innerHTML = '<option value="">Automática (la mejor disponible)</option>' + vs.map(function (v) {
+      var star = scoreVoice(v) >= 95 ? ' ★' : '';
+      return '<option value="' + v.name.replace(/"/g, '&quot;') + '">' + v.name.replace(/</g, '&lt;') + ' · ' + v.lang + star + '</option>';
+    }).join('');
+    sel.value = userName; if (sel.value !== userName) sel.value = '';
+    m.querySelector('#mv-rate').value = String(userRate); if (!m.querySelector('#mv-rate').value) m.querySelector('#mv-rate').value = '1';
+    var note = m.querySelector('#mv-note');
+    if (cloudOn()) note.textContent = 'Voz neuronal activa: es la más natural. Las opciones de arriba se usan solo si falla la conexión.';
+    else if (!vs.length) note.textContent = 'Este dispositivo no tiene voces en español instaladas.';
+    else if (auto && scoreVoice(auto) < 95) note.textContent = 'Consejo: en Microsoft Edge o en el celular hay voces marcadas con ★ mucho más humanas.';
+    else note.textContent = 'Las voces con ★ son las más naturales de tu dispositivo.';
+  }
+  function openMenu() { fillMenu(); var m = document.getElementById('mtje-voice-menu'); if (m) { m.style.display = 'block'; var f = m.querySelector('#mv-on'); if (f) f.focus(); } }
+  function closeMenu() { var m = document.getElementById('mtje-voice-menu'); if (m) m.style.display = 'none'; }
+  function menu() { var m = document.getElementById('mtje-voice-menu'); if (m && m.style.display === 'block') closeMenu(); else openMenu(); }
+  function toggle() { enabled = !enabled; ls(K_ON, enabled ? 'on' : 'off'); if (!enabled) stop(); setUi(); }
 
-  // Los navegadores móviles piden un primer gesto del usuario: se "desbloquea" con el primer toque
+  // Los móviles exigen un primer gesto del usuario para reproducir audio
+  var SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
   function unlock() {
-    try { if (synth) { var u = new SpeechSynthesisUtterance(''); u.volume = 0; synth.speak(u); } } catch (e) {}
-    document.removeEventListener('pointerdown', unlock, true);
-    document.removeEventListener('keydown', unlock, true);
+    try { if (synth && typeof SpeechSynthesisUtterance !== 'undefined') { var u = new SpeechSynthesisUtterance(''); u.volume = 0; synth.speak(u); } } catch (e) {}
+    try { var a = new Audio(SILENT); a.volume = 0; var pr = a.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+    document.removeEventListener('pointerdown', unlock, true); document.removeEventListener('keydown', unlock, true);
   }
-  document.addEventListener('pointerdown', unlock, true);
-  document.addEventListener('keydown', unlock, true);
+  document.addEventListener('pointerdown', unlock, true); document.addEventListener('keydown', unlock, true);
   window.addEventListener('pagehide', stop);
   document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); });
 
-  window.MtjeVoice = { speak: speak, stop: stop, toggle: toggle, toSpeech: toSpeech, pickVoice: pickVoice, scoreVoice: scoreVoice, isEnabled: function () { return enabled; } };
+  window.MtjeVoice = { speak: speak, stop: stop, toggle: toggle, menu: menu, toSpeech: toSpeech, pickVoice: pickVoice, scoreVoice: scoreVoice, isEnabled: function () { return enabled; } };
 
   function init() {
-    if (!synth || typeof SpeechSynthesisUtterance === 'undefined') {      // navegador sin voz: se oculta el botón
-      var b = document.getElementById('mtje-voice-btn'); if (b) b.style.display = 'none';
-      window.MtjeVoice.speak = function () {}; return;
-    }
-    setUi();
+    if (!synth && !window.MTJE_TTS_URL) { var b = document.getElementById('mtje-voice-btn'); if (b) b.style.display = 'none'; window.MtjeVoice.speak = function () {}; return; }
+    setUi(); buildMenu();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
